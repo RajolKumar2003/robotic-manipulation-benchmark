@@ -1,0 +1,10 @@
+{
+  "episodes": 20,
+  "seed": 7,
+  "timestep_s": 0.002,
+  "success_threshold_m": 0.03,
+  "success_rate": 1.0,
+  "mean_final_error_m": 2.1017199124328495e-06,
+  "median_final_error_m": 9.035202229559862e-07,
+  "mean_episode_error_m": 0.0453830547022971
+}
